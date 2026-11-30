@@ -285,8 +285,8 @@
             "state": {
               "type": "timer-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "timer-view"
+              "icon": "timer",
+              "title": "Timer"
             }
           },
           {
@@ -339,7 +339,7 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "fb7072ca8e899abe",
+  "active": "3511e8284c2d484d",
   "lastOpenFiles": [
     "02 - School/论文/人机交互/Digital Companionship/Drawing 2026-11-26 14.41.44.excalidraw.md",
     "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
