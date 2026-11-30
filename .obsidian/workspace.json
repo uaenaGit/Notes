@@ -115,12 +115,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 - HOME/operation tips/macOS/常用快捷键.md",
+                "file": "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "常用快捷键"
+              "title": "动手学深度学习"
             }
           }
         ],
@@ -291,7 +291,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "01 - HOME/operation tips/macOS/常用快捷键.md",
+                "file": "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -327,6 +327,7 @@
   },
   "active": "aa0ea1d326c1fbc9",
   "lastOpenFiles": [
+    "01 - HOME/operation tips/macOS/常用快捷键.md",
     "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
     "02 - School/课程/知识图谱导论/杭州旅游智能助手实现方案.md",
     "02 - School/论文/人机交互/Digital Companionship/Drawing 2026-11-26 14.41.44.excalidraw.md",
@@ -363,7 +364,6 @@
     "02 - School/tutorial/大模型学习路线-交互图谱/自动备份/写入前备份-2026-11-11_115013.md",
     "02 - School/公司/项目/可信AI工业平台/概览.md",
     "02 - School/tutorial/大模型学习路线-交互图谱/自动备份/写入前备份-2026-11-11_113628.md",
-    "02 - School/tutorial/大模型学习路线-交互图谱/自动备份/大模型学习路线-知识图谱笔记-2026-11-11.md",
     "02 - School/tutorial/大模型学习知识地图.canvas",
     "02 - School/tutorial/大模型学习路线-交互图谱/preview.png",
     "02 - School/tutorial/大模型学习路线-交互图谱/preview-panel.png",
