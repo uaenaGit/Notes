@@ -129,12 +129,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "06 - 题库/00. Skils/python/dict.md",
+                "file": "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "dict"
+              "title": "动手学深度学习"
             }
           }
         ],
@@ -213,7 +213,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "06 - 题库/00. Skils/python/dict.md",
+                "file": "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -232,7 +232,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "06 - 题库/00. Skils/python/dict.md",
+                "file": "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -305,7 +305,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "06 - 题库/00. Skils/python/dict.md",
+                "file": "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -315,7 +315,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
@@ -339,10 +339,10 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "6eecacd8d5d45268",
+  "active": "3511e8284c2d484d",
   "lastOpenFiles": [
-    "06 - 题库/00. Skils/cpp stl/unordered_map.md",
     "06 - 题库/00. Skils/python/dict.md",
+    "06 - 题库/00. Skils/cpp stl/unordered_map.md",
     "06 - 题库/00. Skils/python/set.md",
     "06 - 题库/00. Skils/python/list.md",
     "06 - 题库/01. Leetcode/02 - files/102. 二叉树层序遍历.md",
