@@ -129,12 +129,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 - HOME/operation tips/vscode/常用快捷键.md",
+                "file": "06 - 题库/Leetcode/03 - tips/CPP/string-substr.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "常用快捷键"
+              "title": "string-substr"
             }
           }
         ],
@@ -305,7 +305,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "01 - HOME/operation tips/vscode/常用快捷键.md",
+                "file": "06 - 题库/Leetcode/03 - tips/CPP/string-substr.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -341,12 +341,16 @@
   },
   "active": "6eecacd8d5d45268",
   "lastOpenFiles": [
+    "06 - 题库/Leetcode/03 - tips/CPP/从集合论到位运算（常见位运算技巧）.md",
+    "06 - 题库/Leetcode/02 - files/3. 无重复字符的最长子串.md",
+    "06 - 题库/Leetcode/02 - files/00.md",
+    "06 - 题库/Leetcode/01 - intro/简介.md",
+    "01 - HOME/operation tips/vscode/常用快捷键.md",
     "01 - HOME/operation tips/macOS/常用快捷键.md",
     "01 - HOME/operation tips/devcpp/常用快捷键.md",
     "02 - School/tutorial/大模型学习路线-跨专业研一到就业.md",
     "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
     "02 - School/tutorial/大模型学习路线-交互图谱/大模型学习路线-笔记总览.md",
-    "01 - HOME/operation tips/vscode/常用快捷键.md",
     "Users/yangyu/Documents/codex/D2l-ai/dropout_experiments.py.md",
     "Users/yangyu/Documents/codex/D2l-ai/dropout_exercises.ipynb.md",
     "Users/yangyu/Documents/codex/D2l-ai",
@@ -373,10 +377,6 @@
     "02 - School/tutorial/知识节点/检索增强 RAG.md",
     "02 - School/tutorial/知识节点/每周 - 每月复盘.md",
     "02 - School/tutorial/知识节点/动手学深度学习.md",
-    "02 - School/tutorial/知识节点/按需补数学.md",
-    "02 - School/tutorial/大模型学习路线-交互图谱/使用说明.md",
-    "02 - School/论文/机器翻译/Progress in machine translation/Drawing 2026-11-16 09.17.54.excalidraw.md",
-    "02 - School/课程/知识图谱导论/课程考核.md",
     "02 - School/tutorial/backup-before-sync-20261026-154129/大模型学习知识地图.canvas",
     "02 - School/tutorial/大模型学习知识地图.canvas",
     "02 - School/tutorial/大模型学习路线-交互图谱/preview.png",
