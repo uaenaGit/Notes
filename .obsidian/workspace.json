@@ -129,12 +129,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "06 - 题库/cpp stl/numeric/accumulate.md",
+                "file": "06 - 题库/00. Skils/python/dict.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "accumulate"
+              "title": "dict"
             }
           }
         ],
@@ -213,7 +213,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "06 - 题库/cpp stl/numeric/accumulate.md",
+                "file": "06 - 题库/00. Skils/python/dict.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -232,7 +232,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "06 - 题库/cpp stl/numeric/accumulate.md",
+                "file": "06 - 题库/00. Skils/python/dict.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -305,7 +305,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "06 - 题库/cpp stl/numeric/accumulate.md",
+                "file": "06 - 题库/00. Skils/python/dict.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -339,44 +339,44 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "1578df80e8165b61",
+  "active": "6eecacd8d5d45268",
   "lastOpenFiles": [
-    "06 - 题库/cpp stl/algorithm/next_permutation.md",
-    "06 - 题库/Leetcode/02 - files/12. 整数转罗马数字.md",
-    "06 - 题库/Leetcode/02 - files/1. 两数之和.md",
-    "06 - 题库/Leetcode/02 - files/22. 括号生成.md",
-    "06 - 题库/Leetcode/02 - files/13. 罗马数组转整数.md",
-    "06 - 题库/cpp stl/unordered_set.md",
-    "06 - 题库/cpp stl/unordered_map.md",
-    "06 - 题库/cpp stl/priority_queue.md",
-    "06 - 题库/Leetcode/02 - files/3. 无重复字符的最长子串.md",
-    "06 - 题库/Leetcode/01 - intro/简介.md",
-    "06 - 题库/Leetcode/02 - files/00.md",
-    "06 - 题库/Leetcode/02 - files/未命名.md",
-    "06 - 题库/Leetcode/03 - tips/CPP/string-substr.md",
-    "06 - 题库/Leetcode/03 - tips/CPP/从集合论到位运算（常见位运算技巧）.md",
-    "01 - HOME/operation tips/vscode/常用快捷键.md",
-    "01 - HOME/operation tips/macOS/常用快捷键.md",
-    "01 - HOME/operation tips/devcpp/常用快捷键.md",
-    "02 - School/tutorial/大模型学习路线-跨专业研一到就业.md",
-    "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
-    "02 - School/tutorial/大模型学习路线-交互图谱/大模型学习路线-笔记总览.md",
-    "Users/yangyu/Documents/codex/D2l-ai/dropout_experiments.py.md",
-    "Users/yangyu/Documents/codex/D2l-ai/dropout_exercises.ipynb.md",
+    "06 - 题库/00. Skils/cpp stl/unordered_map.md",
+    "06 - 题库/00. Skils/python/dict.md",
+    "06 - 题库/00. Skils/python/set.md",
+    "06 - 题库/00. Skils/python/list.md",
+    "06 - 题库/01. Leetcode/02 - files/102. 二叉树层序遍历.md",
+    "06 - 题库/00. Skils/python/lambda & cache.md",
+    "06 - 题库/00. Skils/python/algorithm/sort.md",
+    "06 - 题库/00. Skils/python/algorithm/math & builtin.md",
+    "06 - 题库/00. Skils/python/algorithm/itertools.md",
+    "06 - 题库/00. Skils/python/algorithm/bisect.md",
+    "06 - 题库/00. Skils/python/algorithm",
+    "06 - 题库/00. Skils/python/sortedcontainers.md",
+    "06 - 题库/00. Skils/python/heapq.md",
+    "06 - 题库/00. Skils/python/collections/deque.md",
+    "06 - 题库/00. Skils/python/collections/defaultdict & Counter.md",
+    "06 - 题库/00. Skils/python/collections",
+    "06 - 题库/00. Skils/python/str.md",
+    "06 - 题库/00. Skils/python",
+    "06 - 题库/00. Skils/python.md",
+    "06 - 题库/00. Skils",
+    "06 - 题库/01. Leetcode/02 - files/80. 删除有序数组中的重复项 Ⅱ.md",
+    "1.md",
+    "06 - 题库/01. Leetcode/02 - files/77. 组合.md",
+    "06 - 题库/01. Leetcode/02 - files/70. 爬楼梯.md",
+    "06 - 题库/01. Leetcode/02 - files/67. 二进制求和.md",
+    "06 - 题库/01. Leetcode/02 - files/56. 区间合并.md",
+    "06 - 题库/01. Leetcode/02 - files/55. 跳跃游戏.md",
+    "06 - 题库/01. Leetcode/02 - files/51. N 皇后.md",
+    "06 - 题库/01. Leetcode/02 - files/15. 三数之和.md",
+    "06 - 题库/01. Leetcode/02 - files/14. 最长公共前缀.md",
     "Users/yangyu/Documents/codex/D2l-ai",
     "Users/yangyu/Documents/codex",
     "Users/yangyu/Documents",
     "Users/yangyu",
     "Users",
-    "01 - HOME/records/睛问使用（上机）.md",
-    "02 - School/tutorial/大模型学习路线-交互图谱/自动备份/写入前备份-2026-11-11_115013.md",
-    "02 - School/tutorial/大模型学习路线-交互图谱/自动备份/写入前备份-2026-11-11_111045.md",
-    "02 - School/tutorial/大模型学习路线-交互图谱/自动备份/快照-2026-11-11.md",
     "02 - School/论文/自然语言处理",
-    "02 - School/论文/人机交互/Digital Companionship",
-    "02 - School/论文/机器翻译",
-    "02 - School/论文/人机交互",
-    "02 - School/tutorial/大模型学习路线-交互图谱/自动备份/快照-2026-11-22.json",
     "02 - School/tutorial/backup-before-sync-20261026-154129/大模型学习知识地图.canvas",
     "02 - School/tutorial/大模型学习知识地图.canvas",
     "02 - School/tutorial/大模型学习路线-交互图谱/preview.png",
