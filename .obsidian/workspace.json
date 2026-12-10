@@ -141,12 +141,14 @@
             "id": "7e5c7c240d9177b2",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "02 - School/论文/人机交互/Digital Companionship/Drawing 2026-11-26 14.41.44.excalidraw.md"
+                "file": "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-11-26 14.41.44.excalidraw"
+              "icon": "lucide-file",
+              "title": "动手学深度学习"
             }
           }
         ],
@@ -225,7 +227,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "02 - School/论文/人机交互/Digital Companionship/Drawing 2026-11-26 14.41.44.excalidraw.md",
+                "file": "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -244,7 +246,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "02 - School/论文/人机交互/Digital Companionship/Drawing 2026-11-26 14.41.44.excalidraw.md",
+                "file": "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -317,7 +319,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "02 - School/论文/人机交互/Digital Companionship/Drawing 2026-11-26 14.41.44.excalidraw.md",
+                "file": "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -353,6 +355,7 @@
   },
   "active": "7e5c7c240d9177b2",
   "lastOpenFiles": [
+    "02 - School/论文/人机交互/Digital Companionship/Drawing 2026-11-26 14.41.44.excalidraw.md",
     "02 - School/论文/agent memory/A Survey on the Memory Mechanism of Large  Language Model based Agents/Drawing 2026-12-10 10.23.29.excalidraw.md",
     "01 - HOME/operation tips/vscode/常用快捷键.md",
     "02 - School/论文/agent memory/A Survey on the Memory Mechanism of Large  Language Model based Agents",
@@ -384,7 +387,6 @@
     "06 - 题库/01. Leetcode/02 - files/70. 爬楼梯.md",
     "06 - 题库/01. Leetcode/02 - files/67. 二进制求和.md",
     "06 - 题库/01. Leetcode/02 - files/56. 区间合并.md",
-    "06 - 题库/01. Leetcode/02 - files/55. 跳跃游戏.md",
     "Users/yangyu/Documents/codex/D2l-ai",
     "Users/yangyu/Documents/codex",
     "Users/yangyu/Documents",
