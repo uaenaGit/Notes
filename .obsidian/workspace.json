@@ -143,10 +143,10 @@
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "02 - School/论文/agent memory/A Survey on the Memory Mechanism of Large  Language Model based Agents/Drawing 2026-12-10 10.23.29.excalidraw.md"
+                "file": "02 - School/论文/人机交互/Digital Companionship/Drawing 2026-11-26 14.41.44.excalidraw.md"
               },
               "icon": "excalidraw-icon",
-              "title": "Drawing 2026-12-10 10.23.29.excalidraw"
+              "title": "Drawing 2026-11-26 14.41.44.excalidraw"
             }
           }
         ],
@@ -225,7 +225,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "02 - School/论文/agent memory/A Survey on the Memory Mechanism of Large  Language Model based Agents/Drawing 2026-12-10 10.23.29.excalidraw.md",
+                "file": "02 - School/论文/人机交互/Digital Companionship/Drawing 2026-11-26 14.41.44.excalidraw.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -244,7 +244,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "02 - School/论文/agent memory/A Survey on the Memory Mechanism of Large  Language Model based Agents/Drawing 2026-12-10 10.23.29.excalidraw.md",
+                "file": "02 - School/论文/人机交互/Digital Companionship/Drawing 2026-11-26 14.41.44.excalidraw.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -317,7 +317,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "02 - School/论文/agent memory/A Survey on the Memory Mechanism of Large  Language Model based Agents/Drawing 2026-12-10 10.23.29.excalidraw.md",
+                "file": "02 - School/论文/人机交互/Digital Companionship/Drawing 2026-11-26 14.41.44.excalidraw.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -351,10 +351,10 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "c4b7f5945a8bfbf9",
+  "active": "7e5c7c240d9177b2",
   "lastOpenFiles": [
-    "01 - HOME/operation tips/vscode/常用快捷键.md",
     "02 - School/论文/agent memory/A Survey on the Memory Mechanism of Large  Language Model based Agents/Drawing 2026-12-10 10.23.29.excalidraw.md",
+    "01 - HOME/operation tips/vscode/常用快捷键.md",
     "02 - School/论文/agent memory/A Survey on the Memory Mechanism of Large  Language Model based Agents",
     "02 - School/论文/agent memory",
     "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
