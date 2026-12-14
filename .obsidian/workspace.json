@@ -134,7 +134,7 @@
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -209,7 +209,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "02 - School/论文/自然语言处理/LoRA/Drawing 2026-12-10 23.32.45.excalidraw.md",
+                "file": "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -228,7 +228,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "02 - School/论文/自然语言处理/LoRA/Drawing 2026-12-10 23.32.45.excalidraw.md",
+                "file": "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -301,7 +301,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "02 - School/论文/自然语言处理/LoRA/Drawing 2026-12-10 23.32.45.excalidraw.md",
+                "file": "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -335,13 +335,13 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "4d13934c265b2f8f",
+  "active": "6f1586002874ea0f",
   "lastOpenFiles": [
+    "02 - School/论文/自然语言处理/LoRA/Drawing 2026-12-10 23.32.45.excalidraw.md",
     "Pasted image 20261211162855.png",
     "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
     "01 - HOME/operation tips/vscode/常用快捷键.md",
     "02 - School/tutorial/大模型学习路线-跨专业研一到就业.md",
-    "02 - School/论文/自然语言处理/LoRA/Drawing 2026-12-10 23.32.45.excalidraw.md",
     "02 - School/论文/自然语言处理/LoRA",
     "02 - School/论文/人机交互/Digital Companionship/Drawing 2026-11-26 14.41.44.excalidraw.md",
     "02 - School/论文/agent memory/A Survey on the Memory Mechanism of Large  Language Model based Agents/Drawing 2026-12-10 10.23.29.excalidraw.md",
@@ -383,7 +383,6 @@
     "Pasted Image 20260312194616_170.png",
     "Pasted Image 20260312194605_776.png",
     "Pasted Image 20260308201949_529.png",
-    "Pasted Image 20260308201917_484.png",
-    "Pasted Image 20260308201737_293.png"
+    "Pasted Image 20260308201917_484.png"
   ]
 }
