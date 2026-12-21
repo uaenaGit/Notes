@@ -148,7 +148,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -315,7 +315,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "02 - School/论文/agent memory/A Survey on the Memory Mechanism of Large  Language Model based Agents/Drawing 2026-12-10 10.23.29.excalidraw.md",
+                "file": "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -349,10 +349,10 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "0328a87112f7b45b",
+  "active": "6f1586002874ea0f",
   "lastOpenFiles": [
-    "02 - School/论文/agent memory/A Survey on the Memory Mechanism of Large  Language Model based Agents/基于大语言模型的智能体记忆机制综述.md",
     "02 - School/论文/agent memory/A Survey on the Memory Mechanism of Large  Language Model based Agents/Drawing 2026-12-10 10.23.29.excalidraw.md",
+    "02 - School/论文/agent memory/A Survey on the Memory Mechanism of Large  Language Model based Agents/基于大语言模型的智能体记忆机制综述.md",
     "Pasted image 20261218141321.png",
     "02 - School/论文/自然语言处理/LoRA/Drawing 2026-12-10 23.32.45.excalidraw.md",
     "02 - School/tutorial/大模型学习路线-交互图谱/节点笔记/动手学深度学习.md",
